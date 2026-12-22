@@ -1,4 +1,4 @@
 # Changelog
 
-## 0.2.0
-- returns improvements batch 1
+## 0.3.0
+- returns improvements batch 2
